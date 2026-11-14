@@ -39,6 +39,7 @@ Custom fonts
 ...and many other features to simplify development
 
 # Visual features:
+Enhanced menu  
 Explosion effect  
 Lightning bolt effect  
 Rain effect  
