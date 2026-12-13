@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(LanguageSelectScreen.class)
 public abstract class LanguageSelectScreenMixin {
-
     @Inject(method = "render", at = @At(value = "HEAD"))
     public void fluffy_fur$renderEnhancedBackground(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick, CallbackInfo ci) {
         if (FluffyFurClientConfig.ENHANCED_MENU.get()) {

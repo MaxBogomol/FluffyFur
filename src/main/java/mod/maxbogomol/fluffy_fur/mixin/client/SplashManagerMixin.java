@@ -15,7 +15,6 @@ import java.util.List;
 
 @Mixin(SplashManager.class)
 public abstract class SplashManagerMixin {
-
     @Shadow
     @Final
     private List<String> splashes;

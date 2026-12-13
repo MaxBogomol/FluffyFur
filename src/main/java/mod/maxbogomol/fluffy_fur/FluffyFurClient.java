@@ -29,7 +29,6 @@ import java.awt.*;
 import java.util.List;
 
 public class FluffyFurClient {
-
     public static boolean optifinePresent = false;
     public static boolean piracyPresent = false;
 

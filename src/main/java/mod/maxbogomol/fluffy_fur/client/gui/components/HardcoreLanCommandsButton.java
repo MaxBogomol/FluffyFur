@@ -11,7 +11,6 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.sounds.SoundEvents;
 
 public class HardcoreLanCommandsButton extends Button {
-
     public static final Component ALLOW_COMMANDS_LABEL = Component.translatable("selectWorld.allowCommands");
 
     public HardcoreLanCommandsButton(int x, int y, int width, int height) {

@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(EditGameRulesScreen.class)
 public abstract class EditGameRulesScreenMixin {
-
     @Inject(at = @At("HEAD"), method = "render")
     public void fluffy_fur$renderEnhancedBackground(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick, CallbackInfo ci) {
         if (FluffyFurClientConfig.ENHANCED_MENU.get()) {

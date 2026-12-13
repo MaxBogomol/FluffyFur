@@ -18,7 +18,6 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class PlayerSkinMenuScreen extends Screen {
-
     public List<SkinEntry> skins = new ArrayList<>();
     public List<SkinCapeEntry> skinCapes = new ArrayList<>();
     public List<SkinEffectEntry> skinEffects = new ArrayList<>();

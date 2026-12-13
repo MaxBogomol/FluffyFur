@@ -9,7 +9,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(targets = "net.minecraft.client.gui.screens.LanguageSelectScreen$LanguageSelectionList")
 public abstract class LanguageSelectionListMixin {
-
     @Inject(at = @At("HEAD"), method = "renderBackground(Lnet/minecraft/client/gui/GuiGraphics;)V", cancellable = true)
     private void onRenderBackground(GuiGraphics pGuiGraphics, CallbackInfo ci) {
         if (FluffyFurClientConfig.ENHANCED_MENU.get()) {

@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(ShareToLanScreen.class)
 public abstract class ShareToLanScreenMixin {
-
     @Inject(at = @At("RETURN"), method = "render")
     public void fluffy_fur$render(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick, CallbackInfo ci) {
         ShareToLanScreen self = (ShareToLanScreen) ((Object) this);

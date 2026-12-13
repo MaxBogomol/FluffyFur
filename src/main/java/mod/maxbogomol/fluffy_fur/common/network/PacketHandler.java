@@ -12,7 +12,6 @@ import net.minecraftforge.network.PacketDistributor;
 import net.minecraftforge.network.simple.SimpleChannel;
 
 public abstract class PacketHandler {
-
     public static final PacketDistributor<Pair<Level, BlockPos>> TRACKING_CHUNK_AND_NEAR = new PacketDistributor<>(
             (_d, pairSupplier) -> {
                 var pair = pairSupplier.get();

@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(ThrownTrident.class)
 public abstract class ThrownTridentMixin {
-
     @Shadow
     private boolean dealtDamage;
 

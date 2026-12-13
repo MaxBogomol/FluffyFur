@@ -16,7 +16,6 @@ import java.util.List;
 
 @Mixin(RootSpectatorMenuCategory.class)
 public abstract class RootSpectatorMenuCategoryMixin {
-
     @Shadow
     @Final
     private List<SpectatorMenuItem> items;

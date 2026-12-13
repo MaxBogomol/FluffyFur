@@ -11,7 +11,6 @@ import org.spongepowered.asm.mixin.injection.Slice;
 
 @Mixin(Blocks.class)
 public abstract class BlocksMixin  {
-
     @ModifyArg(method = "<clinit>", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/level/block/FlowerBlock;<init>(Lnet/minecraft/world/effect/MobEffect;ILnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)V", ordinal = 0), slice = @Slice(from = @At(value = "CONSTANT", args = "stringValue=torchflower")))
     private static BlockBehaviour.Properties fluffy_fur$modifyTorchflower(BlockBehaviour.Properties properties) {
         return properties.lightLevel(blockState -> 12);

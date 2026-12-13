@@ -9,7 +9,6 @@ import net.minecraftforge.client.extensions.common.IClientFluidTypeExtensions;
 import net.minecraftforge.fluids.FluidType;
 
 public class FluidParticle extends GenericParticle {
-
     public FluidParticle(ClientLevel level, FluidParticleOptions options, double x, double y, double z, double vx, double vy, double vz) {
         super(level, options, null, x, y, z, vx, vy, vz);
         if (!options.fluidStack.isEmpty()) {

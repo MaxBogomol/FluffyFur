@@ -17,7 +17,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(ScrollPanel.class)
 public abstract class ScrollPanelMixin {
-
     @Inject(at = @At("HEAD"), method = "drawBackground", remap = false)
     public void fluffy_fur$renderEnhancedBackground(GuiGraphics guiGraphics, Tesselator tess, float partialTick, CallbackInfo ci) {
         if (FluffyFurClientConfig.ENHANCED_MENU.get()) {

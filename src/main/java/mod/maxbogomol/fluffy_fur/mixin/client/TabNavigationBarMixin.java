@@ -10,7 +10,6 @@ import org.spongepowered.asm.mixin.injection.ModifyArg;
 
 @Mixin(TabNavigationBar.class)
 public abstract class TabNavigationBarMixin {
-
     @ModifyArg(method = "render", at = @At(value = "INVOKE", target = "Lnet/minecraft/client/gui/GuiGraphics;blit(Lnet/minecraft/resources/ResourceLocation;IIFFIIII)V"))
     private ResourceLocation fluffy_fur$replaceHeaderSeparator(ResourceLocation value) {
         if (FluffyFurClientConfig.ENHANCED_MENU.get()) {

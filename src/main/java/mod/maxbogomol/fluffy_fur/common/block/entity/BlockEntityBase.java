@@ -13,7 +13,6 @@ import org.jetbrains.annotations.NotNull;
 import java.util.Random;
 
 public abstract class BlockEntityBase extends BlockEntity {
-
     public Random random = new Random();
 
     public BlockEntityBase(BlockEntityType<?> type, BlockPos pos, BlockState blockState) {

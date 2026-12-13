@@ -12,7 +12,6 @@ import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.world.phys.Vec3;
 
 public class SphereParticleBehavior extends ParticleBehavior implements ICustomBehaviorParticleRender {
-
     public int longs;
     public int lats;
     public boolean stretch;

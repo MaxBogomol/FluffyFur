@@ -20,7 +20,6 @@ import java.awt.*;
 
 @Mixin(TitleScreen.class)
 public abstract class TitleScreenMixin {
-
     @Unique
     private int fluffy_fur$ticks = 0;
 

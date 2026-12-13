@@ -12,7 +12,6 @@ import net.minecraft.world.item.DyeColor;
 import java.awt.*;
 
 public class PinkHeartsPlayerSkinEffect extends PlayerSkinEffect {
-
     public PinkHeartsPlayerSkinEffect(String id) {
         super(id);
     }

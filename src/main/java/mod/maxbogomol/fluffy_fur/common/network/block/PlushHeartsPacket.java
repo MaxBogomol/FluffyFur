@@ -21,7 +21,6 @@ import java.awt.*;
 import java.util.function.Supplier;
 
 public class PlushHeartsPacket extends PositionClientPacket {
-
     public PlushHeartsPacket(double x, double y, double z) {
         super(x, y, z);
     }

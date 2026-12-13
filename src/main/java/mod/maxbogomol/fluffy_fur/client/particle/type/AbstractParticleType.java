@@ -8,7 +8,6 @@ import net.minecraft.core.particles.ParticleType;
 import net.minecraft.network.FriendlyByteBuf;
 
 public class AbstractParticleType <T extends GenericParticleOptions> extends ParticleType<T> {
-
     public AbstractParticleType() {
         super(false, new ParticleOptions.Deserializer<>() {
             @Override

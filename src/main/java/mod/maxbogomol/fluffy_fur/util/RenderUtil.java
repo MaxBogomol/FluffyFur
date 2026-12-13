@@ -42,7 +42,6 @@ import java.util.function.Supplier;
 import static net.minecraft.util.Mth.sqrt;
 
 public class RenderUtil {
-
     public static CustomItemRenderer customItemRenderer;
     public static float blitOffset = 0;
 

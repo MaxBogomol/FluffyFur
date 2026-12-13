@@ -15,7 +15,6 @@ import net.minecraft.world.phys.Vec3;
 import java.awt.*;
 
 public class SparkParticleBehavior extends ParticleBehavior {
-
     public ColorParticleData colorData;
     public GenericParticleData transparencyData;
     public GenericParticleData scaleData;

@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(LivingEntity.class)
 public abstract class LivingEntityMixin {
-
     @Inject(method = "getJumpBoostPower", at = @At("RETURN"), cancellable = true)
     private void fluffy_fur$getJumpBoostPower(CallbackInfoReturnable<Float> cir) {
         Entity self = (Entity) ((Object) this);

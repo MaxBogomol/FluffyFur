@@ -16,7 +16,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import javax.annotation.Nullable;
 
 public class MatchBlockTagConnectionPredicate implements ConnectionPredicate {
-
     public static final Serializer<MatchBlockTagConnectionPredicate> SERIALIZER = new Serializer<>() {
         @Override
         public MatchBlockTagConnectionPredicate deserialize(JsonObject json) throws JsonParseException {

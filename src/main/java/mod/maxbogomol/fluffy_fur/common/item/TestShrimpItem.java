@@ -20,7 +20,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.List;
 
 public class TestShrimpItem extends Item {
-
     public TestShrimpItem(Properties properties) {
         super(properties);
     }

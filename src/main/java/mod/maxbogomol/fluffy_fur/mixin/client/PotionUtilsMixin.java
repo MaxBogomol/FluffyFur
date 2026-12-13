@@ -17,7 +17,6 @@ import java.util.Map;
 
 @Mixin(PotionUtils.class)
 public class PotionUtilsMixin {
-
     @ModifyVariable(method = "addPotionTooltip(Ljava/util/List;Ljava/util/List;F)V", at = @At("STORE"), ordinal = 0)
     private static Map<Attribute, AttributeModifier> fluffy_fur$addPotionTooltipModifier(Map<Attribute, AttributeModifier> map) {
         Player player = FluffyFur.proxy.getPlayer();

@@ -7,7 +7,6 @@ import net.minecraft.server.packs.resources.SimplePreparableReloadListener;
 import net.minecraft.util.profiling.ProfilerFiller;
 
 public class FluffyFurResourcePacksReloadListener extends SimplePreparableReloadListener<Object> {
-
     @Override
     protected Object prepare(ResourceManager resourceManager, ProfilerFiller profiler) {
         FluffyFurModsHandler.fileLoaded = false;

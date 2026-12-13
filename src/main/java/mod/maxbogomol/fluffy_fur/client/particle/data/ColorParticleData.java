@@ -6,7 +6,6 @@ import net.minecraft.util.Mth;
 import java.awt.*;
 
 public class ColorParticleData {
-
     public final float r1, g1, b1, r2, g2, b2;
     public final float rr11, rr12, rb11, rb12, rg11, rg12, rr21, rr22, rb21, rb22, rg21, rg22;
     public final float colorCoefficient;

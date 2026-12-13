@@ -12,7 +12,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class ItemSkinEntry {
-
     public boolean canApplyOnItem(ItemStack itemStack) {
         return true;
     }

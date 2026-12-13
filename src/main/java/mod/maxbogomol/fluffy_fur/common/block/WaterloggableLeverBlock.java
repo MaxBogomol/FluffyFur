@@ -17,7 +17,6 @@ import net.minecraft.world.level.material.Fluids;
 import javax.annotation.Nullable;
 
 public class WaterloggableLeverBlock extends LeverBlock implements SimpleWaterloggedBlock {
-
     public WaterloggableLeverBlock(Properties properties) {
         super(properties);
         this.registerDefaultState(this.stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(POWERED, Boolean.valueOf(false)).setValue(FACE, AttachFace.WALL).setValue(BlockStateProperties.WATERLOGGED, false));

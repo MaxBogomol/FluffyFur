@@ -33,7 +33,6 @@ import java.util.List;
 import java.util.Map;
 
 public class LevelRenderHandler {
-
     public static Matrix4f MATRIX4F = null;
     static MultiBufferSource.BufferSource DELAYED_RENDER = null;
     public static RenderTarget DEPTH_CACHE;

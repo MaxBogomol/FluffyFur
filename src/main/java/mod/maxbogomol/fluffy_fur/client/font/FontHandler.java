@@ -9,7 +9,6 @@ import net.minecraft.resources.ResourceLocation;
 import java.util.Map;
 
 public class FontHandler {
-
     public static Font createFont(ResourceLocation resourceLocation, boolean filterFishyGlyphs) {
         return new Font(font -> getFontSets().getOrDefault(resourceLocation, getMissingFontSet()), filterFishyGlyphs);
     }

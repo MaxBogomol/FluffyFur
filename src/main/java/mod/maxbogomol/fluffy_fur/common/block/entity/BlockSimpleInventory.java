@@ -17,7 +17,6 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.items.ItemHandlerHelper;
 
 public abstract class BlockSimpleInventory extends BlockEntityBase {
-
     private final SimpleContainer itemHandler = createItemHandler();
 
     public BlockSimpleInventory(BlockEntityType<?> type, BlockPos pos, BlockState state) {

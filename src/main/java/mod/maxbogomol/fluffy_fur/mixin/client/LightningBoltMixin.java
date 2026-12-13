@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(LightningBolt.class)
 public abstract class LightningBoltMixin {
-
     @Shadow
     private int life;
 

@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.Block;
 import org.jetbrains.annotations.NotNull;
 
 public class HeadBlockItem extends BlockItem implements Equipable {
-
     public HeadBlockItem(Block block, Properties properties) {
         super(block, properties);
     }

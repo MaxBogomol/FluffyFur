@@ -23,7 +23,6 @@ import java.util.List;
 import java.util.function.Function;
 
 public class TrailParticleBehavior extends ParticleBehavior implements ICustomBehaviorParticleRender {
-
     public ColorParticleData colorData;
     public GenericParticleData transparencyData;
     public boolean secondColor;

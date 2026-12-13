@@ -17,7 +17,6 @@ import net.minecraftforge.api.distmarker.OnlyIn;
 import java.util.Random;
 
 public class CustomBook {
-
     public Random random = new Random();
 
     public boolean isBook(Level level, Vec3 pos, ItemStack itemStack) {

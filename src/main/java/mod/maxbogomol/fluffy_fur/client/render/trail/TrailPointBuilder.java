@@ -9,7 +9,6 @@ import java.util.function.Supplier;
 import java.util.stream.Collectors;
 
 public class TrailPointBuilder {
-
     public final List<TrailPoint> trailPoints = new ArrayList<>();
     public final Supplier<Integer> trailLength;
 

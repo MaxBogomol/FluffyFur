@@ -16,7 +16,6 @@ import net.minecraft.world.item.ItemStack;
 import java.util.Collection;
 
 public class FluffyFurCommand {
-
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
         dispatcher.register(Commands.literal("fluffy_fur")
                 .requires(s -> true)

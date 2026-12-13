@@ -9,7 +9,6 @@ import java.util.ArrayList;
 import java.util.Collection;
 
 public class MultiCreativeTab extends CreativeModeTab {
-
     public ResourceLocation multiBackgroundLocation;
     public ResourceLocation subArrowsImage = MultiCreativeTabBuilder.STANDARD_SUB_ARROWS;
     public ArrayList<SubCreativeTab> subCreativeTabs = new ArrayList<>();

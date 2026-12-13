@@ -5,7 +5,6 @@ import com.mojang.blaze3d.vertex.VertexFormatElement;
 import java.util.concurrent.atomic.AtomicInteger;
 
 public class FluffyFurVertexFormatElement extends VertexFormatElement {
-
     public FluffyFurVertexFormatElement(Type type, Usage usage, int count) {
         super(Sequence.nextValue(), type, usage, count);
     }

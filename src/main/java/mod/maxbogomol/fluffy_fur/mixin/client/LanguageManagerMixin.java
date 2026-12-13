@@ -16,7 +16,6 @@ import java.util.stream.Stream;
 
 @Mixin(LanguageManager.class)
 public abstract class LanguageManagerMixin {
-
     @Inject(at = @At("RETURN"), method = "extractLanguages", cancellable = true)
     private static void fluffy_fur$extractLanguages(Stream<PackResources> packResources, CallbackInfoReturnable<Map<String, LanguageInfo>> cir) {
         Map<String, LanguageInfo> map = new HashMap<>(cir.getReturnValue());

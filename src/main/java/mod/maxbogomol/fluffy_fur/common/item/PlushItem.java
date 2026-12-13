@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.Block;
 import org.jetbrains.annotations.NotNull;
 
 public class PlushItem extends BlockItem implements Equipable {
-
     public PlushItem(Block block, Properties properties) {
         super(block, properties);
     }

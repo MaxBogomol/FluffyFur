@@ -16,8 +16,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(Painting.class)
 public abstract class PaintingMixin {
-
-    @Shadow public abstract Holder<PaintingVariant> getVariant();
+    @Shadow
+    public abstract Holder<PaintingVariant> getVariant();
 
     @Inject(at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/decoration/Painting;spawnAtLocation(Lnet/minecraft/world/level/ItemLike;)Lnet/minecraft/world/entity/item/ItemEntity;"), method = "dropItem", cancellable = true)
     public void fluffy_fur$dropItem(Entity broken, CallbackInfo ci) {

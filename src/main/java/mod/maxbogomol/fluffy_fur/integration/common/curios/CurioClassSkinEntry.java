@@ -8,7 +8,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class CurioClassSkinEntry extends ItemClassSkinEntry {
-
     public CurioClassSkinEntry(Class item, String skin) {
         super(item, skin);
     }

@@ -11,7 +11,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(Zombie.class)
 public abstract class ZombieMixin {
-
     @Inject(method = "handleAttributes", at = @At("RETURN"))
     private void fluffy_fur$handleAttributes(float difficulty, CallbackInfo ci) {
         if (FluffyFurConfig.LEADER_ZOMBIE_FIX.get()) {

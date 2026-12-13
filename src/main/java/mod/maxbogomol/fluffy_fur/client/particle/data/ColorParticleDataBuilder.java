@@ -5,7 +5,6 @@ import mod.maxbogomol.fluffy_fur.common.easing.Easing;
 import java.awt.*;
 
 public class ColorParticleDataBuilder {
-
     protected float r1, g1, b1, r2, g2, b2;
     protected float rr11 = -1, rr12 = -1, rb11 = -1, rb12 = -1, rg11 = -1, rg12 = -1, rr21 = -1, rr22 = -1, rb21 = -1, rb22 = -1, rg21 = -1, rg22 = -1;
     protected float colorCoefficient = 1f;

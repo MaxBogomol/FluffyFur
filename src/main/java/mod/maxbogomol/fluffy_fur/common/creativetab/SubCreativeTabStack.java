@@ -9,7 +9,6 @@ import java.util.Collection;
 import java.util.function.Supplier;
 
 public class SubCreativeTabStack extends SubCreativeTab {
-
     public ArrayList<SubCreativeTab> subCreativeTabs = new ArrayList<>();
 
     public static SubCreativeTabStack create() {

@@ -6,7 +6,6 @@ import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 
 public class FoxEarsModel extends EarsModel  {
-
     public FoxEarsModel(ModelPart root) {
         super(root);
     }

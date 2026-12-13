@@ -19,8 +19,7 @@ import java.util.Collection;
 import java.util.function.Consumer;
 
 public class GenericParticleOptions implements ParticleOptions {
-
-    ParticleType<?> type;
+    private final ParticleType<?> type;
 
     public RenderType renderType = FluffyFurRenderTypes.ADDITIVE_PARTICLE;
     public ParticleRenderType particleRenderType = GenericParticleRenderType.INSTANCE;

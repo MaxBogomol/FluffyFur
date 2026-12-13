@@ -7,7 +7,6 @@ import mod.maxbogomol.fluffy_fur.client.particle.options.GenericParticleOptions;
 import net.minecraft.world.phys.Vec3;
 
 public class SparkParticleBehaviorBuilder extends ParticleBehaviorBuilder {
-
     public ColorParticleData colorData = GenericParticleOptions.DEFAULT_COLOR;
     public GenericParticleData transparencyData = GenericParticleOptions.DEFAULT_GENERIC;
     public GenericParticleData scaleData =  GenericParticleData.create(1).build();

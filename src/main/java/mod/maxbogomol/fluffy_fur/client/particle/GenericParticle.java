@@ -24,7 +24,6 @@ import java.util.Random;
 import java.util.function.Consumer;
 
 public class GenericParticle extends TextureSheetParticle {
-
     public static final Random random = new Random();
 
     public RenderType renderType;

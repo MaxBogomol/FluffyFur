@@ -11,7 +11,6 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.gameevent.GameEvent;
 
 public class FireBlockModifier {
-
     public boolean canLightBlock(Level level, BlockPos blockPos, BlockState blockState, Entity entity) {
         return CampfireBlock.canLight(blockState) || CandleBlock.canLight(blockState) || CandleCakeBlock.canLight(blockState);
     }

@@ -17,7 +17,6 @@ import java.util.*;
 import java.util.function.Consumer;
 
 public class ExtendedShaderInstance extends ShaderInstance {
-
     public Map<String, Consumer<Uniform>> defaultUniformData;
     public Collection<String> uniformsToCache = new ArrayList<>();
 

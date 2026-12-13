@@ -37,7 +37,6 @@ import java.util.ArrayList;
 import java.util.UUID;
 
 public class FluffyFurClientEvents {
-
     public static UUID FOX = UUID.fromString("a3b9ab92-41ea-4ec1-87f8-db64036c105f"); //MaxBogomol
     public static UUID VOICES = UUID.fromString("2472235e-b8f9-47c7-aa8f-ca9fcc48d92e"); //FurryFoxes
 

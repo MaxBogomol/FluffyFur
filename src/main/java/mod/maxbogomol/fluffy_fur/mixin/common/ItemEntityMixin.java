@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(ItemEntity.class)
 public abstract class ItemEntityMixin {
-
     @Inject(at = @At("HEAD"), method = "tick")
     public void fluffy_fur$tick(CallbackInfo ci) {
         ItemEntity self = (ItemEntity) ((Object) this);

@@ -6,7 +6,6 @@ import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.particle.ParticleEngine;
 
 public class LeavesParticle extends GenericParticle {
-
     private float rotSpeed;
     private final float particleRandom;
     private final float spinAcceleration;

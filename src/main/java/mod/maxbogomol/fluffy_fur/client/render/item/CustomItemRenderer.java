@@ -21,7 +21,6 @@ import net.minecraft.world.level.block.HalfTransparentBlock;
 import net.minecraft.world.level.block.StainedGlassPaneBlock;
 
 public class CustomItemRenderer extends ItemRenderer {
-    
     public CustomItemRenderer(Minecraft minecraft, TextureManager textureManager, ModelManager modelManager, ItemColors itemColors, BlockEntityWithoutLevelRenderer blockEntityRenderer) {
         super(minecraft, textureManager, modelManager, itemColors, blockEntityRenderer);
     }

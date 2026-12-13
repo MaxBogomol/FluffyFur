@@ -14,7 +14,6 @@ import java.util.Optional;
 import java.util.function.Supplier;
 
 public class TeleportToSpawnPointPacket extends ServerPacket {
-
     @Override
     public void execute(Supplier<NetworkEvent.Context> context) {
         ServerPlayer player = context.get().getSender();

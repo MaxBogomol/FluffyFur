@@ -18,7 +18,6 @@ import java.util.Map;
 
 @Mixin(ClientEventHandler.class)
 public abstract class CurioTooltipMixin implements IMixinConfigPlugin {
-
     @Override
     public boolean shouldApplyMixin(String targetClassName, String mixinClassName) {
         if (mixinClassName.startsWith("top.theillusivec4.curios.client.ClientEventHandler")) {

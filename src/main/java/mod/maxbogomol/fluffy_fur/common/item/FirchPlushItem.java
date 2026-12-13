@@ -14,7 +14,6 @@ import org.jetbrains.annotations.NotNull;
 import java.util.function.Consumer;
 
 public class FirchPlushItem extends BlockItem implements Equipable {
-
     public FirchPlushItem(Block block, Properties properties) {
         super(block, properties);
     }

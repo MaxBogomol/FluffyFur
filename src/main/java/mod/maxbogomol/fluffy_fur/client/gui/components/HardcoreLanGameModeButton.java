@@ -11,7 +11,6 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.level.GameType;
 
 public class HardcoreLanGameModeButton extends Button {
-
     public static final Component GAME_MODE_LABEL = Component.translatable("selectWorld.gameMode");
     public GameType gameMode;
 

@@ -29,7 +29,6 @@ import org.joml.Vector3f;
 import java.awt.*;
 
 public class FluffyFurEffects {
-
     public static Color lightningBoltBlueColor = new Color(159, 250, 255);
     public static Color lightningBoltPurpleColor = new Color(247, 78, 255);
     public static Color explosionRedColor = new Color(196, 46, 34);

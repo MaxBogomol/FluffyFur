@@ -16,7 +16,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(CreativeModeInventoryScreen.class)
 public abstract class CreativeModeInventoryScreenMixin {
-
     @Inject(at = @At("HEAD"), method = "selectTab")
     private void fluffy_fur$selectTab(CreativeModeTab tab, CallbackInfo ci) {
         for (SubCreativeTabButton sb : FluffyFurClientEvents.subCreativeTabButtons) {

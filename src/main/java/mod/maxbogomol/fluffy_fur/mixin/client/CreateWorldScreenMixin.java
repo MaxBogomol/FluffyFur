@@ -16,7 +16,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(CreateWorldScreen.class)
 public abstract class CreateWorldScreenMixin {
-
     @Inject(at = @At("HEAD"), method = "renderDirtBackground")
     public void fluffy_fur$renderEnhancedBackground(GuiGraphics guiGraphics, CallbackInfo ci) {
         if (FluffyFurClientConfig.ENHANCED_MENU.get()) {

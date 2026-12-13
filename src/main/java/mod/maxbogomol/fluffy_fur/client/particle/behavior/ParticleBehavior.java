@@ -13,7 +13,6 @@ import org.joml.Vector3f;
 import java.util.Random;
 
 public class ParticleBehavior {
-
     public static final Random random = new Random();
 
     public SpinParticleData xSpinData;

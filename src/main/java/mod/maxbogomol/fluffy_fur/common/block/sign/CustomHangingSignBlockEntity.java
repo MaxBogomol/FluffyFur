@@ -7,7 +7,6 @@ import net.minecraft.world.level.block.entity.HangingSignBlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class CustomHangingSignBlockEntity extends HangingSignBlockEntity {
-
     public CustomHangingSignBlockEntity(BlockPos pos, BlockState state) {
         super(pos, state);
     }

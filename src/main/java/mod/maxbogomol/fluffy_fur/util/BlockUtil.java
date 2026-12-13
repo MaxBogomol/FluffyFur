@@ -8,7 +8,6 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class BlockUtil {
-
     public static boolean growCrop(ItemStack stack, Level level, BlockPos blockPos) {
         if (BoneMealItem.growCrop(stack, level, blockPos)) {
             return true;

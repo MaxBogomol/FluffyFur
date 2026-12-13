@@ -23,7 +23,6 @@ import java.awt.*;
 import java.util.Random;
 
 public class HardcoreShareToLanScreenHandler {
-
     public static boolean isDumbAss = false;
     public static int isDumbAssTicks = 0;
     public static long dumbAssSeed = 0L;

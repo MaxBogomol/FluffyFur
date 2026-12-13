@@ -12,7 +12,6 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 
 public class FluffyFurGlslPreprocessor extends GlslPreprocessor {
-
     public static final FluffyFurGlslPreprocessor PREPROCESSOR = new FluffyFurGlslPreprocessor();
 
     @Nullable

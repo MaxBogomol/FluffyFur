@@ -34,7 +34,6 @@ import java.util.List;
 import java.util.Random;
 
 public class ThingItem extends Item implements IParticleItem, IGuiParticleItem {
-
     private static final Random random = new Random();
 
     public ThingItem(Properties properties) {

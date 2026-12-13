@@ -15,7 +15,6 @@ public class LightParticleData {
     }
 
     public static class Glow extends LightParticleData {
-
         @Override
         public int getLight(GenericParticle particle, Level level, float partialTicks) {
             return 0xF000F0;
@@ -23,7 +22,6 @@ public class LightParticleData {
     }
 
     public static class Value extends LightParticleData {
-
         public final int value;
 
         public Value(int value) {

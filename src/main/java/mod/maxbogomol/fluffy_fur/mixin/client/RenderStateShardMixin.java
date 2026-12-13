@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(RenderStateShard.class)
 public class RenderStateShardMixin {
-
     @Shadow @Final protected String name;
 
     @Inject(at = @At("HEAD"), method = "setupRenderState", cancellable = true)

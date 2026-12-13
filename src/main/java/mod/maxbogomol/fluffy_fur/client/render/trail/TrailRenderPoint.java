@@ -6,7 +6,6 @@ import net.minecraft.world.phys.Vec2;
 import org.joml.Vector4f;
 
 public class TrailRenderPoint {
-
     public final float xp;
     public final float xn;
     public final float yp;

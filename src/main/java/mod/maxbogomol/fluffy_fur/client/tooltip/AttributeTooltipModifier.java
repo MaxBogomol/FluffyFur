@@ -6,7 +6,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.TooltipFlag;
 
 public class AttributeTooltipModifier {
-
     public boolean isToolBase(AttributeModifier modifier, Player player, TooltipFlag flag) {
         return false;
     }

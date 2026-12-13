@@ -8,7 +8,6 @@ import net.minecraft.client.particle.ParticleProvider;
 import net.minecraft.client.particle.SpriteSet;
 
 public class SpriteParticleType extends AbstractParticleType<SpriteParticleOptions> {
-
     public SpriteParticleType() {
         super();
     }

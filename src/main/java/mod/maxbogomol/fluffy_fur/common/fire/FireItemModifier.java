@@ -14,7 +14,6 @@ import net.minecraft.world.phys.BlockHitResult;
 import java.util.Random;
 
 public class FireItemModifier {
-
     public static final Random random = new Random();
 
     public boolean isCreeperInteract(Entity entity, Player player, InteractionHand hand) {

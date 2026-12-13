@@ -47,7 +47,6 @@ public class SpriteParticleData {
     }
 
     public static class Random extends SpriteParticleData {
-
         @Override
         public void init(GenericParticle particle) {
             if (particle.spriteSet != null) particle.pickSprite(particle.spriteSet);
@@ -55,7 +54,6 @@ public class SpriteParticleData {
     }
 
     public static class First extends SpriteParticleData {
-
         @Override
         public void init(GenericParticle particle) {
             if (particle.spriteSet != null) particle.pickSprite(0);
@@ -63,7 +61,6 @@ public class SpriteParticleData {
     }
 
     public static class Last extends SpriteParticleData {
-
         @Override
         public void init(GenericParticle particle) {
             if (particle.spriteSet != null) particle.pickSprite(particle.spriteSet.sprites.size() - 1);
@@ -71,7 +68,6 @@ public class SpriteParticleData {
     }
 
     public static class Value extends SpriteParticleData {
-
         public int value;
 
         public Value(int value) {
@@ -89,7 +85,6 @@ public class SpriteParticleData {
     }
 
     public static class WithAge extends SpriteParticleData {
-
         @Override
         public void init(GenericParticle particle) {
             if (particle.spriteSet != null) particle.pickSprite(0);
@@ -102,7 +97,6 @@ public class SpriteParticleData {
     }
 
     public static class Crumbs extends SpriteParticleData {
-
         public float offset;
         public float size;
 
@@ -110,7 +104,6 @@ public class SpriteParticleData {
             this.offset = offset;
             this.size = size;
         }
-
 
         @Override
         public float getU0(GenericParticle particle) {
@@ -134,7 +127,6 @@ public class SpriteParticleData {
     }
 
     public static class CrumbsRandom extends Crumbs {
-
         public CrumbsRandom(float offset, float size) {
             super(offset, size);
         }
@@ -146,7 +138,6 @@ public class SpriteParticleData {
     }
 
     public static class CrumbsFirst extends Crumbs {
-
         public CrumbsFirst(float offset, float size) {
             super(offset, size);
         }
@@ -158,7 +149,6 @@ public class SpriteParticleData {
     }
 
     public static class CrumbsLast extends Crumbs {
-
         public CrumbsLast(float offset, float size) {
             super(offset, size);
         }
@@ -170,7 +160,6 @@ public class SpriteParticleData {
     }
 
     public static class CrumbsValue extends Crumbs {
-
         public int value;
 
         public CrumbsValue(int value, float offset, float size) {
@@ -189,7 +178,6 @@ public class SpriteParticleData {
     }
 
     public static class CrumbsWithAge extends Crumbs {
-
         public CrumbsWithAge(float offset, float size) {
             super(offset, size);
         }

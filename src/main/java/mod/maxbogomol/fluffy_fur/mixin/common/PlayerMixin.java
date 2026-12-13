@@ -15,7 +15,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Player.class)
 public abstract class PlayerMixin {
-
     @Inject(at = @At("RETURN"), method = "<init>")
     private void fluffy_fur$Player(Level level, BlockPos pos, float yRot, GameProfile gameProfile, CallbackInfo ci) {
         Player self = (Player) ((Object) this);

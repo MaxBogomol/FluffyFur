@@ -10,7 +10,6 @@ import net.minecraftforge.forgespi.language.IModFileInfo;
 import net.minecraftforge.forgespi.locating.IModFile;
 
 public class PackHandler {
-
     public static void addPack(AddPackFindersEvent event, String modId, String id, Component name, String path, PackType packType, Pack.Position packPosition, PackSource packSource) {
         addPack(event, modId, id, name, path, packType, packPosition, packSource, false, true);
     }

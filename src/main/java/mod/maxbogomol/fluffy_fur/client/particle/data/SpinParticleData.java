@@ -4,7 +4,6 @@ import mod.maxbogomol.fluffy_fur.common.easing.Easing;
 import net.minecraft.util.RandomSource;
 
 public class SpinParticleData extends GenericParticleData {
-
     public final float spinOffset;
     public final float rsp1, rsp2;
     public final float rso1, rso2;

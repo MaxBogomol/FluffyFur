@@ -17,7 +17,6 @@ import net.minecraftforge.fml.common.Mod;
 import java.util.Map;
 
 public class FluffyFurItemSkins {
-
     @Mod.EventBusSubscriber(modid = FluffyFur.MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static class ClientRegistryEvents {
         @SubscribeEvent

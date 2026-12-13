@@ -13,7 +13,6 @@ import net.minecraft.world.item.ItemStack;
 import java.util.Optional;
 
 public class PlushRenderer implements BlockEntityRenderer<PlushBlockEntity> {
-
     @Override
     public void render(PlushBlockEntity blockEntity, float partialTicks, PoseStack poseStack, MultiBufferSource bufferSource, int light, int overlay) {
         Minecraft minecraft = Minecraft.getInstance();

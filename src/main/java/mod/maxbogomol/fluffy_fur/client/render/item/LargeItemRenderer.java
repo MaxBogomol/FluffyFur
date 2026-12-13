@@ -22,7 +22,6 @@ import java.util.Map;
 
 @OnlyIn(Dist.CLIENT)
 public class LargeItemRenderer {
-
     public static ModelResourceLocation getModelResourceLocation(String modId, String item) {
         return new ModelResourceLocation(new ResourceLocation(modId, item + "_in_hand"), "inventory");
     }

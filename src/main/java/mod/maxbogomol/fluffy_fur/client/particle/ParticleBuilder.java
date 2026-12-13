@@ -23,7 +23,6 @@ import java.util.Random;
 import java.util.function.Consumer;
 
 public class ParticleBuilder {
-
     public static final Random random = new Random();
 
     public final GenericParticleOptions options;

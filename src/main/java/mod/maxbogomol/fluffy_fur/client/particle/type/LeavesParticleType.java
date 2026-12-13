@@ -9,7 +9,6 @@ import net.minecraft.client.particle.ParticleProvider;
 import net.minecraft.client.particle.SpriteSet;
 
 public class LeavesParticleType extends AbstractParticleType<GenericParticleOptions> {
-
     public LeavesParticleType() {
         super();
     }

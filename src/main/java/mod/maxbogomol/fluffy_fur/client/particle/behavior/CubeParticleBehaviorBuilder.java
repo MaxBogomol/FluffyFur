@@ -3,7 +3,6 @@ package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 
 public class CubeParticleBehaviorBuilder extends ParticleBehaviorBuilder {
-
     protected CubeParticleBehaviorBuilder(float xOffset, float yOffset, float zOffset) {
         super(xOffset, yOffset, zOffset);
     }

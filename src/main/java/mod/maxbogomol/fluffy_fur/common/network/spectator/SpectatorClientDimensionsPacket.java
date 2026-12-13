@@ -16,7 +16,6 @@ import net.minecraftforge.network.simple.SimpleChannel;
 import java.util.function.Supplier;
 
 public class SpectatorClientDimensionsPacket extends ClientNBTPacket {
-
     public SpectatorClientDimensionsPacket(CompoundTag data) {
         super(data);
     }

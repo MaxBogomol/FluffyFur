@@ -15,7 +15,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(AbstractSelectionList.class)
 public abstract class AbstractSelectionListMixin {
-
     @Shadow
     private boolean renderBackground;
     @Shadow

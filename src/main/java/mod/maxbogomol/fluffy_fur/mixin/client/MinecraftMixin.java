@@ -20,7 +20,6 @@ import java.util.Random;
 
 @Mixin(Minecraft.class)
 public abstract class MinecraftMixin {
-
     @Unique
     Random fluffy_fur$random = new Random();
 

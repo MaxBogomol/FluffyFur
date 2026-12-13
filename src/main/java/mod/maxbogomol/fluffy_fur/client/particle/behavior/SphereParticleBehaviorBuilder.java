@@ -3,7 +3,6 @@ package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 
 public class SphereParticleBehaviorBuilder extends ParticleBehaviorBuilder {
-
     public int longs = 16;
     public int lats = 8;
     public boolean stretch = true;

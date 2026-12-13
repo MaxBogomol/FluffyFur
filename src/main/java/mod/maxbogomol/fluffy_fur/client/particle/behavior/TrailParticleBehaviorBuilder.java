@@ -8,7 +8,6 @@ import mod.maxbogomol.fluffy_fur.client.particle.options.GenericParticleOptions;
 import java.util.function.Function;
 
 public class TrailParticleBehaviorBuilder extends ParticleBehaviorBuilder {
-
     public ColorParticleData colorData = GenericParticleOptions.DEFAULT_COLOR;
     public GenericParticleData transparencyData = GenericParticleOptions.DEFAULT_GENERIC;
     public boolean secondColor = false;

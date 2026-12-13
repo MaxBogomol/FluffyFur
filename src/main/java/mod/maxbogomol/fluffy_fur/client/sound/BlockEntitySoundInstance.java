@@ -7,7 +7,6 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.block.entity.BlockEntity;
 
 public class BlockEntitySoundInstance<T extends BlockEntity> extends AbstractTickableSoundInstance {
-
     public T blockEntity;
     public static RandomSource RANDOM = RandomSource.create();
 

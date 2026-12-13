@@ -16,7 +16,6 @@ import java.nio.file.Path;
 import java.util.function.Supplier;
 
 public class SpectatorServerDimensionsPacket extends ServerPacket {
-
     @Override
     public void execute(Supplier<NetworkEvent.Context> context) {
         ServerPlayer player = context.get().getSender();

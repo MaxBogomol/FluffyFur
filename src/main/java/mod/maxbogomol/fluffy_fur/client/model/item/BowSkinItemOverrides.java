@@ -9,7 +9,6 @@ import net.minecraft.world.item.ItemStack;
 import javax.annotation.Nullable;
 
 public class BowSkinItemOverrides extends BowItemOverrides {
-
     @Override
     public BakedModel resolve(BakedModel originalModel, ItemStack stack, @Nullable ClientLevel level, @Nullable LivingEntity entity, int seed) {
         ItemSkin skin = ItemSkin.getSkinFromItem(stack);

@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(LightningBoltRenderer.class)
 public abstract class LightningBoltRendererMixin {
-
     @Inject(at = @At("HEAD"), method = "render*", cancellable = true)
     public void fluffy_fur$render(LightningBolt entity, float entityYaw, float partialTicks, PoseStack poseStack, MultiBufferSource buffer, int packedLight, CallbackInfo ci) {
         if (FluffyFurClientConfig.LIGHTNING_BOLT_EFFECT.get()) {

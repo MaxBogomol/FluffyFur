@@ -6,7 +6,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.fluids.capability.IFluidHandler;
 
 public class FluidHandlerContext implements Container {
-
     public IFluidHandler fluid;
 
     public FluidHandlerContext(IFluidHandler fluid) {

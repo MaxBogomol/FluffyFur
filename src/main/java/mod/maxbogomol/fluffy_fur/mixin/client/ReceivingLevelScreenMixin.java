@@ -11,7 +11,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(ReceivingLevelScreen.class)
 public abstract class ReceivingLevelScreenMixin {
-
     @Inject(at = @At("HEAD"), method = "render")
     public void fluffy_fur$renderDirtBackground(GuiGraphics guiGraphics, int mouseX, int mouseY, float partialTick, CallbackInfo ci) {
         ReceivingLevelScreen self = (ReceivingLevelScreen) ((Object) this);

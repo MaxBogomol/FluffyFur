@@ -11,7 +11,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(BlockItem.class)
 public abstract class BlockItemMixin {
-
     @Inject(at = @At("RETURN"), method = "getBlockEntityData", cancellable = true)
     private static void fluffy_fur$getBlockEntityData(ItemStack stack, CallbackInfoReturnable<CompoundTag> cir) {
         if (stack.getItem() instanceof ICustomBlockEntityDataItem customBlockEntityDataItem) {

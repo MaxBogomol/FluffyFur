@@ -1,7 +1,6 @@
 package mod.maxbogomol.fluffy_fur.common.furry;
 
 public class Cow extends Furry {
-
     public Cow(String name) {
         super(name);
     }

@@ -10,7 +10,6 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.level.biome.Biome;
 
 public class MusicModifier {
-
     public boolean isCanPlay(Music defaultMisic, Minecraft minecraft) {
         return true;
     }

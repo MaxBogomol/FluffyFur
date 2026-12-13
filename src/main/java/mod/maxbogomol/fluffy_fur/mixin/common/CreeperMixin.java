@@ -13,7 +13,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(Creeper.class)
 public abstract class CreeperMixin {
-
     @Inject(method = "mobInteract", at = @At("RETURN"), cancellable = true)
     private void fluffy_fur$mobInteract(Player player, InteractionHand hand, CallbackInfoReturnable<InteractionResult> cir) {
         Creeper self = (Creeper) ((Object) this);

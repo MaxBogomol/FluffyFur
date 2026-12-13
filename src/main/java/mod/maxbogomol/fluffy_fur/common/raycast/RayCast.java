@@ -12,7 +12,6 @@ import java.util.List;
 import java.util.function.Predicate;
 
 public class RayCast {
-
     public static RayHitResult getHit(Level level, RayCastContext context) {
         Vec3 start = context.getStartPos();
         Vec3 end = context.getEndPos();

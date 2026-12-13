@@ -8,7 +8,6 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 
 public class FoxPlayerSkin extends FurryPlayerSkin {
-
     public FoxPlayerSkin(String id) {
         super(id);
     }

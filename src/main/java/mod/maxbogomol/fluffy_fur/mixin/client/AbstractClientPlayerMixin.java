@@ -12,7 +12,6 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin(AbstractClientPlayer.class)
 public abstract class AbstractClientPlayerMixin {
-
     @Inject(at = @At("RETURN"), method = "getSkinTextureLocation", cancellable = true)
     private void fluffy_fur$getSkinTextureLocation(CallbackInfoReturnable<ResourceLocation> cir) {
         AbstractClientPlayer self = (AbstractClientPlayer) ((Object) this);
