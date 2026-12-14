@@ -34,6 +34,7 @@ public class FluffyFurBlocks {
 
     public static final RegistryObject<Block> MAXBOGOMOL_PLUSH = BLOCKS.register("maxbogomol_plush", () -> new PlushBlock(BlockBehaviour.Properties.copy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_PINK).noOcclusion()));
     public static final RegistryObject<Block> ONIXTHECAT_PLUSH = BLOCKS.register("onixthecat_plush", () -> new PlushBlock(BlockBehaviour.Properties.copy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_WHITE).noOcclusion()));
+    public static final RegistryObject<Block> ONIXTHECAT_PLUSH_VARIANT = BLOCKS.register("onixthecat_plush_variant", () -> new PlushBlock(BlockBehaviour.Properties.copy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_WHITE).noOcclusion()));
     public static final RegistryObject<Block> UNOLOGICALSAMSAR_PLUSH = BLOCKS.register("unlogicalsamsar_plush", () -> new PlushBlock(BlockBehaviour.Properties.copy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_BROWN).noOcclusion()));
     public static final RegistryObject<Block> FOXAIRPLANE_PLUSH = BLOCKS.register("foxairplane_plush", () -> new PlushBlock(BlockBehaviour.Properties.copy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_RED).noOcclusion()));
     public static final RegistryObject<Block> ONJERLAY_PLUSH = BLOCKS.register("onjerlay_plush", () -> new PlushBlock(BlockBehaviour.Properties.copy(Blocks.WHITE_WOOL).mapColor(MapColor.TERRACOTTA_YELLOW).noOcclusion()));
@@ -72,6 +73,7 @@ public class FluffyFurBlocks {
             PlushBlock.foxSoundPlush.add(TUNIC_THE_FOX_PLUSH.get());
 
             PlushBlock.goatSoundPlush.add(ONIXTHECAT_PLUSH.get());
+            PlushBlock.goatSoundPlush.add(ONIXTHECAT_PLUSH_VARIANT.get());
             PlushBlock.goatSoundPlush.add(DARK_PRINCE_PLUSH.get());
             PlushBlock.goatSoundPlush.add(RALSEI_PLUSH.get());
 

@@ -1,0 +1,7 @@
+{
+	"parent": "fluffy_fur:plush/onixthecat",
+	"textures": {
+		"0": "fluffy_fur:plush/onixthecat_variant",
+		"particle": "fluffy_fur:plush/onixthecat_variant"
+	}
+}

@@ -35,6 +35,7 @@ public class FluffyFurItems {
 
     public static final RegistryObject<Item> MAXBOGOMOL_PLUSH = ITEMS.register("maxbogomol_plush", () -> new PlushItem(FluffyFurBlocks.MAXBOGOMOL_PLUSH.get(), new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
     public static final RegistryObject<Item> ONIXTHECAT_PLUSH = ITEMS.register("onixthecat_plush", () -> new PlushItem(FluffyFurBlocks.ONIXTHECAT_PLUSH.get(), new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
+    public static final RegistryObject<Item> ONIXTHECAT_PLUSH_VARIANT = ITEMS.register("onixthecat_plush_variant", () -> new PlushItem(FluffyFurBlocks.ONIXTHECAT_PLUSH_VARIANT.get(), new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
     public static final RegistryObject<Item> UNOLOGICALSAMSAR_PLUSH = ITEMS.register("unlogicalsamsar_plush", () -> new PlushItem(FluffyFurBlocks.UNOLOGICALSAMSAR_PLUSH.get(), new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
     public static final RegistryObject<Item> FOXAIRPLANE_PLUSH = ITEMS.register("foxairplane_plush", () -> new PlushItem(FluffyFurBlocks.FOXAIRPLANE_PLUSH.get(), new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));
     public static final RegistryObject<Item> ONJERLAY_PLUSH = ITEMS.register("onjerlay_plush", () -> new PlushItem(FluffyFurBlocks.ONJERLAY_PLUSH.get(), new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));

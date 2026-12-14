@@ -13,6 +13,7 @@ public class FluffyFurCurios {
         public static void init() {
             CuriosRendererRegistry.register(FluffyFurItems.MAXBOGOMOL_PLUSH.get(), PlushHeadRenderer::new);
             CuriosRendererRegistry.register(FluffyFurItems.ONIXTHECAT_PLUSH.get(), PlushHeadRenderer::new);
+            CuriosRendererRegistry.register(FluffyFurItems.ONIXTHECAT_PLUSH_VARIANT.get(), PlushHeadRenderer::new);
             CuriosRendererRegistry.register(FluffyFurItems.UNOLOGICALSAMSAR_PLUSH.get(), PlushHeadRenderer::new);
             CuriosRendererRegistry.register(FluffyFurItems.FOXAIRPLANE_PLUSH.get(), PlushHeadRenderer::new);
             CuriosRendererRegistry.register(FluffyFurItems.ONJERLAY_PLUSH.get(), PlushHeadRenderer::new);

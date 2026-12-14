@@ -2,7 +2,7 @@ package mod.maxbogomol.fluffy_fur.mixin.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import mod.maxbogomol.fluffy_fur.client.render.LevelRenderHandler;
-import mod.maxbogomol.fluffy_fur.client.render.RainFogOverlayHandler;
+import mod.maxbogomol.fluffy_fur.client.render.overlay.RainFogOverlayHandler;
 import mod.maxbogomol.fluffy_fur.client.render.RenderBuilder;
 import mod.maxbogomol.fluffy_fur.client.shader.postprocess.PostProcessHandler;
 import mod.maxbogomol.fluffy_fur.registry.client.FluffyFurRenderTypes;

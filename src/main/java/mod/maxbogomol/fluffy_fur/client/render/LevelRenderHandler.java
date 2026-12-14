@@ -71,7 +71,6 @@ public class LevelRenderHandler {
         }
     }
 
-
     public static void standardDelayedRender(RenderLevelStageEvent event) {
         if (event.getStage() == RenderLevelStageEvent.Stage.AFTER_WEATHER) {
             copyDepthBuffer(DEPTH_CACHE);

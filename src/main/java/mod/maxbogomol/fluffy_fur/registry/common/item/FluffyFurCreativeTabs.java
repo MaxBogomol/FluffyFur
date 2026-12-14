@@ -79,6 +79,7 @@ public class FluffyFurCreativeTabs {
 
             addInSub(event, PLUSHIES, FluffyFurItems.MAXBOGOMOL_PLUSH);
             addInSub(event, PLUSHIES, FluffyFurItems.ONIXTHECAT_PLUSH);
+            addInSub(event, PLUSHIES, FluffyFurItems.ONIXTHECAT_PLUSH_VARIANT);
             addInSub(event, PLUSHIES, FluffyFurItems.UNOLOGICALSAMSAR_PLUSH);
             addInSub(event, PLUSHIES, FluffyFurItems.FOXAIRPLANE_PLUSH);
             addInSub(event, PLUSHIES, FluffyFurItems.ONJERLAY_PLUSH);

@@ -5,7 +5,7 @@ import mod.maxbogomol.fluffy_fur.client.bow.BowHandler;
 import mod.maxbogomol.fluffy_fur.client.gui.components.FluffyFurButtonsHandler;
 import mod.maxbogomol.fluffy_fur.client.gui.components.SubCreativeTabButton;
 import mod.maxbogomol.fluffy_fur.client.gui.screen.*;
-import mod.maxbogomol.fluffy_fur.client.render.RainFogOverlayHandler;
+import mod.maxbogomol.fluffy_fur.client.render.overlay.RainFogOverlayHandler;
 import mod.maxbogomol.fluffy_fur.client.screenshake.ScreenshakeHandler;
 import mod.maxbogomol.fluffy_fur.client.shader.postprocess.DepthPostProcess;
 import mod.maxbogomol.fluffy_fur.client.shader.postprocess.PostProcessHandler;
