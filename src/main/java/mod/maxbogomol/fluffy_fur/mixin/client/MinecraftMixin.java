@@ -48,7 +48,7 @@ public abstract class MinecraftMixin {
             }
         }
 
-        if (menuMusic.size() > 0) {
+        if (!menuMusic.isEmpty()) {
             if (minecraft.screen instanceof TitleScreen || defaultMusic == Musics.MENU) {
                 if (!menuMusic.contains(defaultMusic)) {
                     cir.setReturnValue(menuMusic.get(fluffy_fur$random.nextInt(0, menuMusic.size())));
@@ -57,7 +57,7 @@ public abstract class MinecraftMixin {
             }
         }
 
-        if (possibleMusic.size() > 0) {
+        if (!possibleMusic.isEmpty()) {
             cir.setReturnValue(possibleMusic.get(fluffy_fur$random.nextInt(0, possibleMusic.size())));
         }
     }
