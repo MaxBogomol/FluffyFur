@@ -192,10 +192,10 @@ public class ParticleBehavior {
 
         for (int i = 0; i < 4; ++i) {
             Vector3f vector3f = avector3f[i];
+            vector3f.mul(f3);
             vector3f.mul(component.xScale, component.yScale, component.zScale);
             vector3f.add(component.xOffset, component.yOffset, component.zOffset);
             vector3f.rotate(quaternionf);
-            vector3f.mul(f3);
             vector3f.add((float) pos.x(), (float) pos.y(), (float) pos.z());
         }
 
