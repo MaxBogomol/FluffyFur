@@ -82,6 +82,8 @@ public class CubeParticleBehaviorBuilder extends ParticleBehaviorBuilder {
     public ParticleBehavior build() {
         CubeParticleBehavior behavior = new CubeParticleBehavior();
         behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setOffsetData(xOffsetData, yOffsetData, zOffsetData);
+        behavior.setScaleData(xScaleData, yScaleData, zScaleData);
         behavior.setSides(firstSide, secondSide);
         behavior.setCamera(camera, xRotCam, yRotCam);
         return behavior;

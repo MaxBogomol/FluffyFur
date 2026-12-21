@@ -30,6 +30,8 @@ public class GenericParticleOptions implements ParticleOptions {
 
     public static final ColorParticleData DEFAULT_COLOR = ColorParticleData.create(Color.WHITE, Color.WHITE).build();
     public static final GenericParticleData DEFAULT_GENERIC = GenericParticleData.create(1, 0).build();
+    public static final GenericParticleData DEFAULT_GENERIC_ZERO = GenericParticleData.create(0).build();
+    public static final GenericParticleData DEFAULT_GENERIC_ONE = GenericParticleData.create(1).build();
     public static final SpinParticleData DEFAULT_SPIN = SpinParticleData.create(0).build();
     public static final LightParticleData DEFAULT_LIGHT = LightParticleData.GLOW;
     public static final SpriteParticleData DEFAULT_SPRITE = SpriteParticleData.RANDOM;

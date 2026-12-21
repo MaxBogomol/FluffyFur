@@ -45,6 +45,8 @@ public class SparkParticleBehavior extends ParticleBehavior {
     public SparkParticleBehavior copy() {
         SparkParticleBehavior behavior = new SparkParticleBehavior();
         behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setOffsetData(xOffsetData, yOffsetData, zOffsetData);
+        behavior.setScaleData(xScaleData, yScaleData, zScaleData);
         behavior.setSides(firstSide, secondSide);
         behavior.setCamera(camera, xRotCam, yRotCam);
         behavior.setColorData(colorData);

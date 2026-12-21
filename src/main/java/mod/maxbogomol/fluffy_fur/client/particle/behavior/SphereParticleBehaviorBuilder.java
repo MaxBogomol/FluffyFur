@@ -111,6 +111,8 @@ public class SphereParticleBehaviorBuilder extends ParticleBehaviorBuilder {
     public SphereParticleBehavior build() {
         SphereParticleBehavior behavior = new SphereParticleBehavior();
         behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setOffsetData(xOffsetData, yOffsetData, zOffsetData);
+        behavior.setScaleData(xScaleData, yScaleData, zScaleData);
         behavior.setSides(firstSide, secondSide);
         behavior.setCamera(camera, xRotCam, yRotCam);
         behavior.setSphere(longs, lats, stretch);

@@ -3,6 +3,7 @@ package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import mod.maxbogomol.fluffy_fur.client.particle.GenericParticle;
 import mod.maxbogomol.fluffy_fur.client.particle.behavior.component.ParticleBehaviorComponent;
+import mod.maxbogomol.fluffy_fur.client.particle.data.GenericParticleData;
 import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 import net.minecraft.client.Camera;
 import net.minecraft.util.Mth;
@@ -19,6 +20,14 @@ public class ParticleBehavior {
     public SpinParticleData ySpinData;
     public SpinParticleData zSpinData;
 
+    public GenericParticleData xOffsetData;
+    public GenericParticleData yOffsetData;
+    public GenericParticleData zOffsetData;
+
+    public GenericParticleData xScaleData;
+    public GenericParticleData yScaleData;
+    public GenericParticleData zScaleData;
+
     public boolean firstSide;
     public boolean secondSide;
     public boolean camera;
@@ -29,6 +38,18 @@ public class ParticleBehavior {
         this.xSpinData = xSpinData;
         this.ySpinData = ySpinData;
         this.zSpinData = zSpinData;
+    }
+
+    public void setOffsetData(GenericParticleData xOffsetData, GenericParticleData yOffsetData, GenericParticleData zOffsetData) {
+        this.xOffsetData = xOffsetData;
+        this.yOffsetData = yOffsetData;
+        this.zOffsetData = zOffsetData;
+    }
+
+    public void setScaleData(GenericParticleData xScaleData, GenericParticleData yScaleData, GenericParticleData zScaleData) {
+        this.xScaleData = xScaleData;
+        this.yScaleData = yScaleData;
+        this.zScaleData = zScaleData;
     }
 
     public void setSides(boolean firstSide, boolean secondSide) {
@@ -45,6 +66,8 @@ public class ParticleBehavior {
     public ParticleBehavior copy() {
         ParticleBehavior behavior = new ParticleBehavior();
         behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setOffsetData(xOffsetData, yOffsetData, zOffsetData);
+        behavior.setScaleData(xScaleData, yScaleData, zScaleData);
         behavior.setSides(firstSide, secondSide);
         behavior.setCamera(camera, xRotCam, yRotCam);
         return behavior;
@@ -62,6 +85,7 @@ public class ParticleBehavior {
         particle.behaviorComponent = getComponent();
         ParticleBehaviorComponent component = particle.behaviorComponent;
 
+        //Roll
         component.xRoll = xSpinData.spinOffset + xSpinData.startingValue;
         component.randomXSpin = (GenericParticle.pickRandomValue(0, xSpinData.rsp1, xSpinData.rsp2));
         if (random.nextBoolean()) component.randomXSpin = -component.randomXSpin;
@@ -81,18 +105,45 @@ public class ParticleBehavior {
         component.mrx = GenericParticle.pickRandomValue(xSpinData.middleValue, xSpinData.rm1, xSpinData.rm2);
         component.erx = GenericParticle.pickRandomValue(xSpinData.endingValue, xSpinData.re1, xSpinData.re2);
 
-        component.sry = GenericParticle.pickRandomValue(ySpinData.startingValue, xSpinData.rs1, xSpinData.rs2);
-        component.mry = GenericParticle.pickRandomValue(ySpinData.middleValue, xSpinData.rm1, xSpinData.rm2);
-        component.ery = GenericParticle.pickRandomValue(ySpinData.endingValue, xSpinData.re1, xSpinData.re2);
+        component.sry = GenericParticle.pickRandomValue(ySpinData.startingValue, ySpinData.rs1, ySpinData.rs2);
+        component.mry = GenericParticle.pickRandomValue(ySpinData.middleValue, ySpinData.rm1, ySpinData.rm2);
+        component.ery = GenericParticle.pickRandomValue(ySpinData.endingValue, ySpinData.re1, ySpinData.re2);
 
-        component.srz = GenericParticle.pickRandomValue(zSpinData.startingValue, xSpinData.rs1, xSpinData.rs2);
-        component.mrz = GenericParticle.pickRandomValue(zSpinData.middleValue, xSpinData.rm1, xSpinData.rm2);
-        component.erz = GenericParticle.pickRandomValue(zSpinData.endingValue, xSpinData.re1, xSpinData.re2);
+        component.srz = GenericParticle.pickRandomValue(zSpinData.startingValue, zSpinData.rs1, zSpinData.rs2);
+        component.mrz = GenericParticle.pickRandomValue(zSpinData.middleValue, zSpinData.rm1, zSpinData.rm2);
+        component.erz = GenericParticle.pickRandomValue(zSpinData.endingValue, zSpinData.re1, zSpinData.re2);
+
+        //Offset
+        component.sox = GenericParticle.pickRandomValue(xOffsetData.startingValue, xOffsetData.rs1, xOffsetData.rs2);
+        component.mox = GenericParticle.pickRandomValue(xOffsetData.middleValue, xOffsetData.rm1, xOffsetData.rm2);
+        component.eox = GenericParticle.pickRandomValue(xOffsetData.endingValue, xOffsetData.re1, xOffsetData.re2);
+
+        component.soy = GenericParticle.pickRandomValue(yOffsetData.startingValue, yOffsetData.rs1, yOffsetData.rs2);
+        component.moy = GenericParticle.pickRandomValue(yOffsetData.middleValue, yOffsetData.rm1, yOffsetData.rm2);
+        component.eoy = GenericParticle.pickRandomValue(yOffsetData.endingValue, yOffsetData.re1, yOffsetData.re2);
+
+        component.soz = GenericParticle.pickRandomValue(zOffsetData.startingValue, zOffsetData.rs1, zOffsetData.rs2);
+        component.moz = GenericParticle.pickRandomValue(zOffsetData.middleValue, zOffsetData.rm1, zOffsetData.rm2);
+        component.eoz = GenericParticle.pickRandomValue(zOffsetData.endingValue, zOffsetData.re1, zOffsetData.re2);
+
+        //Scale
+        component.ssx = GenericParticle.pickRandomValue(xScaleData.startingValue, xScaleData.rs1, xScaleData.rs2);
+        component.msx = GenericParticle.pickRandomValue(xScaleData.middleValue, xScaleData.rm1, xScaleData.rm2);
+        component.esx = GenericParticle.pickRandomValue(xScaleData.endingValue, xScaleData.re1, xScaleData.re2);
+
+        component.ssy = GenericParticle.pickRandomValue(yScaleData.startingValue, yScaleData.rs1, yScaleData.rs2);
+        component.msy = GenericParticle.pickRandomValue(yScaleData.middleValue, yScaleData.rm1, yScaleData.rm2);
+        component.esy = GenericParticle.pickRandomValue(yScaleData.endingValue, yScaleData.re1, yScaleData.re2);
+
+        component.ssz = GenericParticle.pickRandomValue(zScaleData.startingValue, zScaleData.rs1, zScaleData.rs2);
+        component.msz = GenericParticle.pickRandomValue(zScaleData.middleValue, zScaleData.rm1, zScaleData.rm2);
+        component.esz = GenericParticle.pickRandomValue(zScaleData.endingValue, zScaleData.re1, zScaleData.re2);
     }
 
     public void updateTraits(GenericParticle particle) {
         ParticleBehaviorComponent component = particle.behaviorComponent;
 
+        //Roll
         component.xORoll = component.xRoll;
         component.xRoll = component.xRoll + xSpinData.getValue(particle.age, particle.lifetime, component.srx, component.mrx, component.erx) + component.randomXSpin;
 
@@ -101,13 +152,36 @@ public class ParticleBehavior {
 
         component.zORoll = component.zRoll;
         component.zRoll = component.zRoll + zSpinData.getValue(particle.age, particle.lifetime, component.srz, component.mrz, component.erz) + component.randomZSpin;
+
+        //Offset
+        component.xOffset = xOffsetData.getValue(particle.age, particle.lifetime, component.sox, component.mox, component.eox);
+        component.yOffset = yOffsetData.getValue(particle.age, particle.lifetime, component.soy, component.moy, component.eoy);
+        component.zOffset = zOffsetData.getValue(particle.age, particle.lifetime, component.soz, component.moz, component.eoz);
+
+        //Scale
+        component.xScale = xScaleData.getValue(particle.age, particle.lifetime, component.ssx, component.msx, component.esx);
+        component.yScale = yScaleData.getValue(particle.age, particle.lifetime, component.ssy, component.msy, component.esy);
+        component.zScale = zScaleData.getValue(particle.age, particle.lifetime, component.ssz, component.msz, component.esz);
     }
 
     public void updateRenderTraits(GenericParticle particle, float partialTicks) {
+        ParticleBehaviorComponent component = particle.behaviorComponent;
+        float time = particle.age + partialTicks;
 
+        //Offset
+        component.xOffset = xOffsetData.getValue(time, particle.lifetime, component.sox, component.mox, component.eox);
+        component.yOffset = yOffsetData.getValue(time, particle.lifetime, component.soy, component.moy, component.eoy);
+        component.zOffset = zOffsetData.getValue(time, particle.lifetime, component.soz, component.moz, component.eoz);
+
+        //Scale
+        component.xScale = xScaleData.getValue(time, particle.lifetime, component.ssx, component.msx, component.esx);
+        component.yScale = yScaleData.getValue(time, particle.lifetime, component.ssy, component.msy, component.esy);
+        component.zScale = zScaleData.getValue(time, particle.lifetime, component.ssz, component.msz, component.esz);
     }
 
     public void render(GenericParticle particle, VertexConsumer vertexConsumer, Camera renderInfo, float partialTicks) {
+        ParticleBehaviorComponent component = particle.behaviorComponent;
+
         if (particle.shouldRenderTraits) updateRenderTraits(particle, partialTicks);
 
         Vec3 pos = getPosition(particle, renderInfo, partialTicks);
@@ -118,6 +192,8 @@ public class ParticleBehavior {
 
         for (int i = 0; i < 4; ++i) {
             Vector3f vector3f = avector3f[i];
+            vector3f.mul(component.xScale, component.yScale, component.zScale);
+            vector3f.add(component.xOffset, component.yOffset, component.zOffset);
             vector3f.rotate(quaternionf);
             vector3f.mul(f3);
             vector3f.add((float) pos.x(), (float) pos.y(), (float) pos.z());
