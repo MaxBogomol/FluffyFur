@@ -6,7 +6,6 @@ import mod.maxbogomol.fluffy_fur.client.particle.GenericParticle;
 import mod.maxbogomol.fluffy_fur.client.particle.behavior.component.TrailParticleBehaviorComponent;
 import mod.maxbogomol.fluffy_fur.client.particle.data.ColorParticleData;
 import mod.maxbogomol.fluffy_fur.client.particle.data.GenericParticleData;
-import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 import mod.maxbogomol.fluffy_fur.client.render.RenderBuilder;
 import mod.maxbogomol.fluffy_fur.client.render.trail.TrailPoint;
 import mod.maxbogomol.fluffy_fur.client.render.trail.TrailPointBuilder;
@@ -27,27 +26,43 @@ public class TrailParticleBehavior extends ParticleBehavior implements ICustomBe
     public GenericParticleData transparencyData;
     public boolean secondColor;
     public int trailSize;
-    Function<Float, Float> widthFunc;
+    public Function<Float, Float> widthFunc;
 
-    public TrailParticleBehavior(ColorParticleData colorData, GenericParticleData transparencyData, boolean secondColor, int trailSize, Function<Float, Float> widthFunc, SpinParticleData xSpinData, SpinParticleData ySpinData, SpinParticleData zSpinData, float xOffset, float yOffset, float zOffset, boolean firstSide, boolean secondSide, boolean camera, boolean xRotCam, boolean yRotCam) {
-        super(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+    public void setColorData(ColorParticleData colorData) {
         this.colorData = colorData;
+    }
+
+    public void setTransparencyData(GenericParticleData transparencyData) {
         this.transparencyData = transparencyData;
+    }
+
+    public void setSecondColor(boolean secondColor) {
         this.secondColor = secondColor;
+    }
+
+    public void setTrailSize(int trailSize) {
         this.trailSize = trailSize;
+    }
+
+    public void setWidthFunc(Function<Float, Float> widthFunc) {
         this.widthFunc = widthFunc;
     }
 
     public TrailParticleBehavior copy() {
-        return new TrailParticleBehavior(colorData, transparencyData, secondColor, trailSize, widthFunc, xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+        TrailParticleBehavior behavior = new TrailParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        behavior.setColorData(colorData);
+        behavior.setTransparencyData(transparencyData);
+        behavior.setSecondColor(secondColor);
+        behavior.setTrailSize(trailSize);
+        behavior.setWidthFunc(widthFunc);
+        return behavior;
     }
 
     public static TrailParticleBehaviorBuilder create() {
-        return new TrailParticleBehaviorBuilder(0, 0, 0);
-    }
-
-    public static TrailParticleBehaviorBuilder create(float xOffset, float yOffset, float zOffset) {
-        return new TrailParticleBehaviorBuilder((float) Math.toRadians(xOffset), (float) Math.toRadians(yOffset), (float) Math.toRadians(zOffset));
+        return new TrailParticleBehaviorBuilder();
     }
 
     public TrailParticleBehaviorComponent getComponent() {

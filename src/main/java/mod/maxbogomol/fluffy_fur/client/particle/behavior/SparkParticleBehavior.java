@@ -5,7 +5,6 @@ import mod.maxbogomol.fluffy_fur.client.particle.GenericParticle;
 import mod.maxbogomol.fluffy_fur.client.particle.behavior.component.SparkParticleBehaviorComponent;
 import mod.maxbogomol.fluffy_fur.client.particle.data.ColorParticleData;
 import mod.maxbogomol.fluffy_fur.client.particle.data.GenericParticleData;
-import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 import mod.maxbogomol.fluffy_fur.client.render.RenderBuilder;
 import net.minecraft.client.Camera;
 import net.minecraft.util.FastColor;
@@ -22,26 +21,42 @@ public class SparkParticleBehavior extends ParticleBehavior {
     public Vec3 startPos;
     public Vec3 endPos;
 
-    public SparkParticleBehavior(ColorParticleData colorData, GenericParticleData transparencyData, GenericParticleData scaleData, boolean secondColor, Vec3 startPos, Vec3 endPos, SpinParticleData xSpinData, SpinParticleData ySpinData, SpinParticleData zSpinData, float xOffset, float yOffset, float zOffset, boolean firstSide, boolean secondSide, boolean camera, boolean xRotCam, boolean yRotCam) {
-        super(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+    public void setColorData(ColorParticleData colorData) {
         this.colorData = colorData;
+    }
+
+    public void setTransparencyData(GenericParticleData transparencyData) {
         this.transparencyData = transparencyData;
+    }
+
+    public void setScaleData(GenericParticleData scaleData) {
         this.scaleData = scaleData;
+    }
+
+    public void setSecondColor(boolean secondColor) {
         this.secondColor = secondColor;
+    }
+
+    public void setPos(Vec3 startPos, Vec3 endPos) {
         this.startPos = startPos;
         this.endPos = endPos;
     }
 
     public SparkParticleBehavior copy() {
-        return new SparkParticleBehavior(colorData, transparencyData, scaleData, secondColor, startPos, endPos, xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+        SparkParticleBehavior behavior = new SparkParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        behavior.setColorData(colorData);
+        behavior.setTransparencyData(transparencyData);
+        behavior.setScaleData(scaleData);
+        behavior.setSecondColor(secondColor);
+        behavior.setPos(startPos, endPos);
+        return behavior;
     }
 
     public static SparkParticleBehaviorBuilder create() {
-        return new SparkParticleBehaviorBuilder(0, 0, 0);
-    }
-
-    public static SparkParticleBehaviorBuilder create(float xOffset, float yOffset, float zOffset) {
-        return new SparkParticleBehaviorBuilder((float) Math.toRadians(xOffset), (float) Math.toRadians(yOffset), (float) Math.toRadians(zOffset));
+        return new SparkParticleBehaviorBuilder();
     }
 
     public SparkParticleBehaviorComponent getComponent() {

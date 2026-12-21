@@ -14,10 +14,6 @@ public class TrailParticleBehaviorBuilder extends ParticleBehaviorBuilder {
     public int trailSize = 10;
     public Function<Float, Float> widthFunc = (f) -> f;
 
-    protected TrailParticleBehaviorBuilder(float xOffset, float yOffset, float zOffset) {
-        super(xOffset, yOffset, zOffset);
-    }
-
     public TrailParticleBehaviorBuilder setXSpinData(SpinParticleData xSpinData) {
         this.xSpinData = xSpinData;
         return this;
@@ -127,7 +123,16 @@ public class TrailParticleBehaviorBuilder extends ParticleBehaviorBuilder {
         return this;
     }
 
-    public ParticleBehavior build() {
-        return new TrailParticleBehavior(colorData, transparencyData, secondColor, trailSize, widthFunc, xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+    public TrailParticleBehavior build() {
+        TrailParticleBehavior behavior = new TrailParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        behavior.setColorData(colorData);
+        behavior.setTransparencyData(transparencyData);
+        behavior.setSecondColor(secondColor);
+        behavior.setTrailSize(trailSize);
+        behavior.setWidthFunc(widthFunc);
+        return behavior;
     }
 }

@@ -3,7 +3,6 @@ package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import mod.maxbogomol.fluffy_fur.client.particle.GenericParticle;
-import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 import mod.maxbogomol.fluffy_fur.client.render.RenderBuilder;
 import mod.maxbogomol.fluffy_fur.registry.client.FluffyFurParticles;
 import net.minecraft.client.Camera;
@@ -12,20 +11,16 @@ import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.world.phys.Vec3;
 
 public class CubeParticleBehavior extends ParticleBehavior implements ICustomBehaviorParticleRender {
-    public CubeParticleBehavior(SpinParticleData xSpinData, SpinParticleData ySpinData, SpinParticleData zSpinData, float xOffset, float yOffset, float zOffset, boolean firstSide, boolean secondSide, boolean camera, boolean xRotCam, boolean yRotCam) {
-        super(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
-    }
-
     public CubeParticleBehavior copy() {
-        return new CubeParticleBehavior(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+        CubeParticleBehavior behavior = new CubeParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        return behavior;
     }
 
     public static CubeParticleBehaviorBuilder create() {
-        return new CubeParticleBehaviorBuilder(0, 0, 0);
-    }
-
-    public static CubeParticleBehaviorBuilder create(float xOffset, float yOffset, float zOffset) {
-        return new CubeParticleBehaviorBuilder((float) Math.toRadians(xOffset), (float) Math.toRadians(yOffset), (float) Math.toRadians(zOffset));
+        return new CubeParticleBehaviorBuilder();
     }
 
     @Override

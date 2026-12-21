@@ -19,40 +19,39 @@ public class ParticleBehavior {
     public SpinParticleData ySpinData;
     public SpinParticleData zSpinData;
 
-    public float xOffset;
-    public float yOffset;
-    public float zOffset;
-
     public boolean firstSide;
     public boolean secondSide;
     public boolean camera;
     public boolean xRotCam;
     public boolean yRotCam;
 
-    public ParticleBehavior(SpinParticleData xSpinData, SpinParticleData ySpinData, SpinParticleData zSpinData, float xOffset, float yOffset, float zOffset, boolean firstSide, boolean secondSide, boolean camera, boolean xRotCam, boolean yRotCam) {
+    public void setSpinData(SpinParticleData xSpinData, SpinParticleData ySpinData, SpinParticleData zSpinData) {
         this.xSpinData = xSpinData;
         this.ySpinData = ySpinData;
         this.zSpinData = zSpinData;
-        this.xOffset = xOffset;
-        this.yOffset = yOffset;
-        this.zOffset = zOffset;
+    }
+
+    public void setSides(boolean firstSide, boolean secondSide) {
         this.firstSide = firstSide;
         this.secondSide = secondSide;
+    }
+
+    public void setCamera(boolean camera, boolean xRotCam, boolean yRotCam) {
         this.camera = camera;
         this.xRotCam = xRotCam;
         this.yRotCam = yRotCam;
     }
 
     public ParticleBehavior copy() {
-        return new ParticleBehavior(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+        ParticleBehavior behavior = new ParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        return behavior;
     }
 
     public static ParticleBehaviorBuilder create() {
-        return new ParticleBehaviorBuilder(0, 0, 0);
-    }
-
-    public static ParticleBehaviorBuilder create(float xOffset, float yOffset, float zOffset) {
-        return new ParticleBehaviorBuilder((float) Math.toRadians(xOffset), (float) Math.toRadians(yOffset), (float) Math.toRadians(zOffset));
+        return new ParticleBehaviorBuilder();
     }
 
     public ParticleBehaviorComponent getComponent() {
@@ -162,9 +161,9 @@ public class ParticleBehavior {
         }
 
         ParticleBehaviorComponent component = particle.behaviorComponent;
-        quaternionf.rotateX(Mth.lerp(partialTicks, component.xORoll, component.xRoll) + xOffset);
-        quaternionf.rotateY(Mth.lerp(partialTicks, component.yORoll, component.yRoll) + yOffset);
-        quaternionf.rotateZ(Mth.lerp(partialTicks, component.zORoll, component.zRoll) + zOffset);
+        quaternionf.rotateX(Mth.lerp(partialTicks, component.xORoll, component.xRoll));
+        quaternionf.rotateY(Mth.lerp(partialTicks, component.yORoll, component.yRoll));
+        quaternionf.rotateZ(Mth.lerp(partialTicks, component.zORoll, component.zRoll));
 
         if (particle.roll != 0.0F) {
             quaternionf.rotateY(Mth.lerp(partialTicks, particle.oRoll, particle.roll));

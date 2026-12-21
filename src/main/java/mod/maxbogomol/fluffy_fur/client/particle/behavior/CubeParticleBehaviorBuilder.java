@@ -3,10 +3,6 @@ package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 
 public class CubeParticleBehaviorBuilder extends ParticleBehaviorBuilder {
-    protected CubeParticleBehaviorBuilder(float xOffset, float yOffset, float zOffset) {
-        super(xOffset, yOffset, zOffset);
-    }
-
     public CubeParticleBehaviorBuilder setXSpinData(SpinParticleData xSpinData) {
         this.xSpinData = xSpinData;
         return this;
@@ -84,6 +80,10 @@ public class CubeParticleBehaviorBuilder extends ParticleBehaviorBuilder {
     }
 
     public ParticleBehavior build() {
-        return new CubeParticleBehavior(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+        CubeParticleBehavior behavior = new CubeParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        return behavior;
     }
 }

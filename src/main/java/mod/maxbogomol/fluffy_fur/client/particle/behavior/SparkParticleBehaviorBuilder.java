@@ -14,10 +14,6 @@ public class SparkParticleBehaviorBuilder extends ParticleBehaviorBuilder {
     public Vec3 startPos = null;
     public Vec3 endPos = null;
 
-    protected SparkParticleBehaviorBuilder(float xOffset, float yOffset, float zOffset) {
-        super(xOffset, yOffset, zOffset);
-    }
-
     public SparkParticleBehaviorBuilder setXSpinData(SpinParticleData xSpinData) {
         this.xSpinData = xSpinData;
         return this;
@@ -132,7 +128,16 @@ public class SparkParticleBehaviorBuilder extends ParticleBehaviorBuilder {
         return this;
     }
 
-    public ParticleBehavior build() {
-        return new SparkParticleBehavior(colorData, transparencyData, scaleData, secondColor, startPos, endPos, xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+    public SparkParticleBehavior build() {
+        SparkParticleBehavior behavior = new SparkParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        behavior.setColorData(colorData);
+        behavior.setTransparencyData(transparencyData);
+        behavior.setScaleData(scaleData);
+        behavior.setSecondColor(secondColor);
+        behavior.setPos(startPos, endPos);
+        return behavior;
     }
 }

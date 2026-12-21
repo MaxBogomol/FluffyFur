@@ -7,10 +7,6 @@ public class SphereParticleBehaviorBuilder extends ParticleBehaviorBuilder {
     public int lats = 8;
     public boolean stretch = true;
 
-    protected SphereParticleBehaviorBuilder(float xOffset, float yOffset, float zOffset) {
-        super(xOffset, yOffset, zOffset);
-    }
-
     public SphereParticleBehaviorBuilder setXSpinData(SpinParticleData xSpinData) {
         this.xSpinData = xSpinData;
         return this;
@@ -112,7 +108,12 @@ public class SphereParticleBehaviorBuilder extends ParticleBehaviorBuilder {
         return this;
     }
 
-    public ParticleBehavior build() {
-        return new SphereParticleBehavior(longs, lats, stretch, xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+    public SphereParticleBehavior build() {
+        SphereParticleBehavior behavior = new SphereParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        behavior.setSphere(longs, lats, stretch);
+        return behavior;
     }
 }

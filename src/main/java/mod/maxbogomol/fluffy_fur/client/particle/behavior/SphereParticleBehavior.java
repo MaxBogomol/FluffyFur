@@ -3,7 +3,6 @@ package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import mod.maxbogomol.fluffy_fur.client.particle.GenericParticle;
-import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 import mod.maxbogomol.fluffy_fur.client.render.RenderBuilder;
 import mod.maxbogomol.fluffy_fur.registry.client.FluffyFurParticles;
 import net.minecraft.client.Camera;
@@ -16,23 +15,23 @@ public class SphereParticleBehavior extends ParticleBehavior implements ICustomB
     public int lats;
     public boolean stretch;
 
-    public SphereParticleBehavior(int longs, int lats, boolean stretch, SpinParticleData xSpinData, SpinParticleData ySpinData, SpinParticleData zSpinData, float xOffset, float yOffset, float zOffset, boolean firstSide, boolean secondSide, boolean camera, boolean xRotCam, boolean yRotCam) {
-        super(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+    public void setSphere(int longs, int lats, boolean stretch) {
         this.longs = longs;
         this.lats = lats;
         this.stretch = stretch;
     }
 
     public SphereParticleBehavior copy() {
-        return new SphereParticleBehavior(longs, lats, stretch, xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+        SphereParticleBehavior behavior = new SphereParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        behavior.setSphere(longs, lats, stretch);
+        return behavior;
     }
 
     public static SphereParticleBehaviorBuilder create() {
-        return new SphereParticleBehaviorBuilder(0, 0, 0);
-    }
-
-    public static SphereParticleBehaviorBuilder create(float xOffset, float yOffset, float zOffset) {
-        return new SphereParticleBehaviorBuilder((float) Math.toRadians(xOffset), (float) Math.toRadians(yOffset), (float) Math.toRadians(zOffset));
+        return new SphereParticleBehaviorBuilder();
     }
 
     @Override

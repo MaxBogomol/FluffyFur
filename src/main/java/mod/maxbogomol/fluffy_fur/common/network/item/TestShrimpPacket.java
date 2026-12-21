@@ -106,8 +106,8 @@ public class TestShrimpPacket extends TwoPositionClientPacket {
             Vec3 pos = startPos.add(lookPos.scale(5f));
             ParticleBuilder.create(FluffyFurParticles.WISP)
                     .setRenderType(FluffyFurRenderTypes.TRANSLUCENT_PARTICLE)
-                    .setBehavior(ParticleBehavior.create(90, 0, 0)
-                            .setXSpinData(SpinParticleData.create().randomOffsetDegrees(-5, 5).build())
+                    .setBehavior(ParticleBehavior.create()
+                            .setXSpinData(SpinParticleData.create().setSpinOffsetDegrees(90).randomOffsetDegrees(-5, 5).build())
                             .setYSpinData(SpinParticleData.create().randomOffsetDegrees(-5, 5).build())
                             .setZSpinData(SpinParticleData.create().randomOffset().randomSpin(0.5f).build())
                             .build())

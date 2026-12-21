@@ -8,21 +8,12 @@ public class ParticleBehaviorBuilder {
     public SpinParticleData ySpinData = GenericParticleOptions.DEFAULT_SPIN;
     public SpinParticleData zSpinData = GenericParticleOptions.DEFAULT_SPIN;
 
-    public float xOffset;
-    public float yOffset;
-    public float zOffset;
-
     public boolean firstSide = true;
     public boolean secondSide = true;
+
     public boolean camera = false;
     public boolean xRotCam = true;
     public boolean yRotCam = true;
-
-    protected ParticleBehaviorBuilder(float xOffset, float yOffset, float zOffset) {
-        this.xOffset = xOffset;
-        this.yOffset = yOffset;
-        this.zOffset = zOffset;
-    }
 
     public ParticleBehaviorBuilder setXSpinData(SpinParticleData xSpinData) {
         this.xSpinData = xSpinData;
@@ -101,6 +92,10 @@ public class ParticleBehaviorBuilder {
     }
 
     public ParticleBehavior build() {
-        return new ParticleBehavior(xSpinData, ySpinData, zSpinData, xOffset, yOffset, zOffset, firstSide, secondSide, camera, xRotCam, yRotCam);
+        ParticleBehavior behavior = new ParticleBehavior();
+        behavior.setSpinData(xSpinData, ySpinData, zSpinData);
+        behavior.setSides(firstSide, secondSide);
+        behavior.setCamera(camera, xRotCam, yRotCam);
+        return behavior;
     }
 }
