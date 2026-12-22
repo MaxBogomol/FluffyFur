@@ -1,5 +1,6 @@
 package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 
+import mod.maxbogomol.fluffy_fur.client.particle.data.GenericParticleData;
 import mod.maxbogomol.fluffy_fur.client.particle.data.SpinParticleData;
 
 public class SphereParticleBehaviorBuilder extends ParticleBehaviorBuilder {
@@ -19,6 +20,36 @@ public class SphereParticleBehaviorBuilder extends ParticleBehaviorBuilder {
 
     public SphereParticleBehaviorBuilder setZSpinData(SpinParticleData zSpinData) {
         this.zSpinData = zSpinData;
+        return this;
+    }
+
+    public SphereParticleBehaviorBuilder setXOffsetData(GenericParticleData xOffsetData) {
+        this.xOffsetData = xOffsetData;
+        return this;
+    }
+
+    public SphereParticleBehaviorBuilder setYOffsetData(GenericParticleData yOffsetData) {
+        this.yOffsetData = yOffsetData;
+        return this;
+    }
+
+    public SphereParticleBehaviorBuilder setZOffsetData(GenericParticleData zOffsetData) {
+        this.zOffsetData = zOffsetData;
+        return this;
+    }
+
+    public SphereParticleBehaviorBuilder setXScaleData(GenericParticleData xScaleData) {
+        this.xScaleData = xScaleData;
+        return this;
+    }
+
+    public SphereParticleBehaviorBuilder setYScaleData(GenericParticleData yScaleData) {
+        this.yScaleData = yScaleData;
+        return this;
+    }
+
+    public SphereParticleBehaviorBuilder setZScaleData(GenericParticleData zScaleData) {
+        this.zScaleData = zScaleData;
         return this;
     }
 

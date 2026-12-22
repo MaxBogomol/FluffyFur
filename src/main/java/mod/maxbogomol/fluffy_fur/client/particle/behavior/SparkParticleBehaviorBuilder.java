@@ -29,6 +29,36 @@ public class SparkParticleBehaviorBuilder extends ParticleBehaviorBuilder {
         return this;
     }
 
+    public SparkParticleBehaviorBuilder setXOffsetData(GenericParticleData xOffsetData) {
+        this.xOffsetData = xOffsetData;
+        return this;
+    }
+
+    public SparkParticleBehaviorBuilder setYOffsetData(GenericParticleData yOffsetData) {
+        this.yOffsetData = yOffsetData;
+        return this;
+    }
+
+    public SparkParticleBehaviorBuilder setZOffsetData(GenericParticleData zOffsetData) {
+        this.zOffsetData = zOffsetData;
+        return this;
+    }
+
+    public SparkParticleBehaviorBuilder setXScaleData(GenericParticleData xScaleData) {
+        this.xScaleData = xScaleData;
+        return this;
+    }
+
+    public SparkParticleBehaviorBuilder setYScaleData(GenericParticleData yScaleData) {
+        this.yScaleData = yScaleData;
+        return this;
+    }
+
+    public SparkParticleBehaviorBuilder setZScaleData(GenericParticleData zScaleData) {
+        this.zScaleData = zScaleData;
+        return this;
+    }
+
     public SparkParticleBehaviorBuilder enableSided() {
         return setSided(true);
     }

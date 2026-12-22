@@ -29,6 +29,36 @@ public class TrailParticleBehaviorBuilder extends ParticleBehaviorBuilder {
         return this;
     }
 
+    public TrailParticleBehaviorBuilder setXOffsetData(GenericParticleData xOffsetData) {
+        this.xOffsetData = xOffsetData;
+        return this;
+    }
+
+    public TrailParticleBehaviorBuilder setYOffsetData(GenericParticleData yOffsetData) {
+        this.yOffsetData = yOffsetData;
+        return this;
+    }
+
+    public TrailParticleBehaviorBuilder setZOffsetData(GenericParticleData zOffsetData) {
+        this.zOffsetData = zOffsetData;
+        return this;
+    }
+
+    public TrailParticleBehaviorBuilder setXScaleData(GenericParticleData xScaleData) {
+        this.xScaleData = xScaleData;
+        return this;
+    }
+
+    public TrailParticleBehaviorBuilder setYScaleData(GenericParticleData yScaleData) {
+        this.yScaleData = yScaleData;
+        return this;
+    }
+
+    public TrailParticleBehaviorBuilder setZScaleData(GenericParticleData zScaleData) {
+        this.zScaleData = zScaleData;
+        return this;
+    }
+
     public TrailParticleBehaviorBuilder enableSided() {
         return setSided(true);
     }

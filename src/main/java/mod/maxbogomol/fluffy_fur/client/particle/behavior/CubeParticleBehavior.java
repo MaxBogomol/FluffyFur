@@ -3,6 +3,7 @@ package mod.maxbogomol.fluffy_fur.client.particle.behavior;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import mod.maxbogomol.fluffy_fur.client.particle.GenericParticle;
+import mod.maxbogomol.fluffy_fur.client.particle.behavior.component.ParticleBehaviorComponent;
 import mod.maxbogomol.fluffy_fur.client.render.RenderBuilder;
 import mod.maxbogomol.fluffy_fur.registry.client.FluffyFurParticles;
 import net.minecraft.client.Camera;
@@ -33,12 +34,16 @@ public class CubeParticleBehavior extends ParticleBehavior implements ICustomBeh
 
     @Override
     public void render(GenericParticle particle, PoseStack poseStack, MultiBufferSource buffer, float partialTicks) {
+        ParticleBehaviorComponent component = particle.behaviorComponent;
+
         poseStack.pushPose();
         Camera camera = Minecraft.getInstance().gameRenderer.getMainCamera();
         Vec3 vec3 = camera.getPosition();
         Vec3 pos = getPosition(particle, Minecraft.getInstance().gameRenderer.getMainCamera(), partialTicks);
         poseStack.translate((float) pos.x() + vec3.x(), (float) pos.y() + vec3.y(), (float) pos.z() + vec3.z());
         poseStack.mulPose(getRotate(particle, Minecraft.getInstance().gameRenderer.getMainCamera(), partialTicks));
+        poseStack.scale(component.xScale, component.yScale, component.zScale);
+        poseStack.translate(component.xOffset, component.yOffset, component.zOffset);
 
         RenderBuilder builder = RenderBuilder.create();
         if (particle.bufferSource != null) builder.replaceBufferSource(particle.bufferSource);
