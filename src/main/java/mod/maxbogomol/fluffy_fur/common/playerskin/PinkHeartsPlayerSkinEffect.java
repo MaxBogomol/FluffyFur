@@ -12,6 +12,8 @@ import net.minecraft.world.item.DyeColor;
 import java.awt.*;
 
 public class PinkHeartsPlayerSkinEffect extends PlayerSkinEffect {
+    public static Color heartColor = new Color(DyeColor.PINK.getMapColor().col);
+
     public PinkHeartsPlayerSkinEffect(String id) {
         super(id);
     }
@@ -21,7 +23,7 @@ public class PinkHeartsPlayerSkinEffect extends PlayerSkinEffect {
         if (player.level().isClientSide()) {
             if (random.nextFloat() < 0.2f) {
                 ParticleBuilder.create(FluffyFurParticles.HEART)
-                        .setColorData(ColorParticleData.create(new Color(DyeColor.PINK.getMapColor().col)).build())
+                        .setColorData(ColorParticleData.create(heartColor).build())
                         .setTransparencyData(GenericParticleData.create(0.2f, 0.5f, 0).setEasing(Easing.QUINTIC_IN_OUT).build())
                         .setScaleData(GenericParticleData.create(0.02f, 0.05f, 0).setEasing(Easing.QUINTIC_IN_OUT).build())
                         .setSpinData(SpinParticleData.create().randomSpin(0.01f).build())
