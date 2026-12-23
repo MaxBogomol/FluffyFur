@@ -21,6 +21,8 @@ import java.awt.*;
 import java.util.function.Supplier;
 
 public class PlushHeartsPacket extends PositionClientPacket {
+    public static Color heartColor = new Color(DyeColor.PINK.getMapColor().col);
+
     public PlushHeartsPacket(double x, double y, double z) {
         super(x, y, z);
     }
@@ -34,7 +36,7 @@ public class PlushHeartsPacket extends PositionClientPacket {
     public void execute(Supplier<NetworkEvent.Context> context) {
         Level level = FluffyFur.proxy.getLevel();
         ParticleBuilder.create(FluffyFurParticles.HEART)
-                .setColorData(ColorParticleData.create(new Color(DyeColor.PINK.getMapColor().col)).build())
+                .setColorData(ColorParticleData.create(heartColor).build())
                 .setTransparencyData(GenericParticleData.create(0.2f, 0.5f, 0).setEasing(Easing.QUINTIC_IN_OUT).build())
                 .setScaleData(GenericParticleData.create(0.04f, 0.05f, 0).setEasing(Easing.QUINTIC_IN_OUT).build())
                 .setSpinData(SpinParticleData.create().randomSpin(0.01f).build())
