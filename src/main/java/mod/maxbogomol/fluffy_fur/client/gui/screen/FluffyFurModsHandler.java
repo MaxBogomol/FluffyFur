@@ -128,6 +128,9 @@ public class FluffyFurModsHandler {
 
     public static FluffyFurPanorama getFirstPanorama() {
         loadPanorama();
+        if (FIRST_PANORAMA == null) {
+            FIRST_PANORAMA = FluffyFurClient.VANILLA_PANORAMA;
+        }
         return FIRST_PANORAMA;
     }
 
@@ -138,6 +141,9 @@ public class FluffyFurModsHandler {
 
     public static FluffyFurPanorama getSecondPanorama() {
         loadPanorama();
+        if (SECOND_PANORAMA == null) {
+            SECOND_PANORAMA = FluffyFurClient.VANILLA_PANORAMA;
+        }
         return SECOND_PANORAMA;
     }
 
@@ -175,12 +181,18 @@ public class FluffyFurModsHandler {
     }
 
     public static void setActivePanorama(FluffyFurPanorama panorama) {
+        if (panorama == null) {
+            panorama = FluffyFurClient.VANILLA_PANORAMA;
+        }
         ACTIVE_PANORAMA = panorama.getCustomRenderer();
         ACTIVE_LOGO = panorama.getCustomLogoRenderer();
         ACTIVE_OVERLAY = panorama.getOverlayTexture();
     }
 
     public static void setOpenPanorama(TitleScreen titleScreen, FluffyFurPanorama panorama) {
+        if (panorama == null) {
+            panorama = FluffyFurClient.VANILLA_PANORAMA;
+        }
         setActivePanorama(panorama);
         copyPanoramaRenderer(titleScreen.panorama, ACTIVE_PANORAMA);
 
